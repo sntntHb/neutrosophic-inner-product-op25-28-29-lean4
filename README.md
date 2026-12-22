@@ -2,7 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20223-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20223%20PR%20%235035-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5035)
 
 ## Source
 - **Problem ID:** `FORM-20223`
