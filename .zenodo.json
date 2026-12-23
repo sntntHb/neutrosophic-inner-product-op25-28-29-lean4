@@ -1,0 +1,27 @@
+{
+  "title": "FORM-20223 — Complete Resolution of Open Problems 25, 28, and 29",
+  "description": "<p>This work presents a machine-checked formalization and mathematical resolution of FORM-20223 — Complete Resolution of Open Problems 25, 28, and 29.</p><p>Let F be any linearly ordered integral domain (in particular F = ℤ, ℚ, ℝ, or any ordered field), let n ≥ 1, and let d ≥ 0. 2.1. The Commutative <em>-Ring Structure of F_n(I) and the Faithful Trace The n-cyclic refined neutrosophic ring F_n(I) = a_0 + ∑_j=1^n a_j I_j | a_j ∈ F (with I_i I_j = I_(i+j)mod n, where 0 mod n denotes the cyclic identity I_n) is canonically isomorphic via Φ : F_n(I) xrightarrow∼ F × F[C_n] to the direct product of F and the cyclic group ring F[C_n]: <code>Φ(a_0 + ∑_j=1^n a_j I_j) = (a_0, (a_0 + a_n) g^0 + ∑_j=1^n-1 a_j g^j).</code> We equip F_n(I) with the <strong>canonical cyclic-reversal involution</strong> </em> : F_n(I) → F_n(I): <code>(a_0 + ∑_j=1^n-1 a_j I_j + a_n I_n)^* = a_0 + ∑_j=1^n-1 a_n-j I_j + a_n I_n.</code> Under Φ, * acts as the identity on F and as the standard group-algebra involution g^j ↦ g^-j on F[C_n] (which coincides with complex conjugation on every ℂ-factor of ℝ[C_n] when F = ℝ). Define the F-linear <strong>trace functional</strong> tr(a_0 + ∑_j=1^n a_j I_j) := 2 a_0 + a_n = a_0 + (Φ_cyc(z))_0.</p><p>All mathematical results are machine-checked in <code>NeutrosophicInnerProduct.lean</code> (2,059 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), accompanied by an independent Python verification script (<code>verify_all.py</code>) and a detailed technical report (<code>REPORT.md</code>). Source repository: https://github.com/sntntHb/neutrosophic-inner-product-op25-28-29-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics",
+    "neutrosophic",
+    "inner",
+    "product",
+    "op25"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.54216/jnfs.030204",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}

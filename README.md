@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25550977.svg)](https://doi.org/10.5281/zenodo.25550977)
 # FORM-20223 — Complete Resolution of Open Problems 25, 28, and 29
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
@@ -23,3 +24,7 @@
 python verify_all.py
 ```
 Expected output: `ALL CHECKS PASSED`.
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25550977`](https://doi.org/10.5281/zenodo.25550977)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25550976`](https://doi.org/10.5281/zenodo.25550976)
